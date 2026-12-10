@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-072448-9100-hofstadter-pi-over-two-flux-uniform-fermi-gap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For $\\mathbf k=(k_1,k_2)\\in\\mathbb R^2$ and $m\\in\\mathbb R$, put $d=2+m$. Consider the Bloch Hamiltonian of the $\\pi/2$-flux Hofstadter model with staggered potential.\n\n$$\nH(\\mathbf k;m)=-\\begin{pmatrix}\nd & 1-i e^{2ik_1} & 1-i e^{2ik_2} & 0\\\\\n1+i e^{-2ik_1} & 0 & 0 & -i+e^{2ik_2}\\\\\n1+i e^{-2ik_2} & 0 & 0 & 1+i e^{2ik_1}\\\\\n0 & i+e^{-2ik_2} & 1-i e^{-2ik_1} & -d\n\\end{pmatrix}.\n$$\n\nLet $\\lambda_1(\\mathbf k;m)\\leq\\cdots\\leq\\lambda_4(\\mathbf k;m)$ be its eigenvalues in increasing order, counted with multiplicity. Put $\\mathbf k_F=(\\pi/4,\\pi/4)$ and $\\mu=\\lambda_3(\\mathbf k_F;0)$. Prove that $\\lambda_4(\\mathbf k_F;0)=\\mu$ and that for every $m\\in[-2,2]\\setminus\\{0\\}$ there exists a $\\delta>0$ such that\n\n$$\n\\mu+\\delta\\leq\\lambda_4(\\mathbf k;m),\\qquad\n\\lambda_3(\\mathbf k;m)\\leq\\mu-\\delta\n\\qquad\\text{for all }\\mathbf k\\in\\mathbb R^2.\n$$",
+          "title": "Uniform Fermi gap in the π/2-flux Hofstadter model",
+          "value": "The gap supplies the spectral separation at nonzero mass needed to apply the paper’s conductivity theorem to this four-band model."
+        },
+        "zh": {
+          "statement": "给定 $\\mathbf k=(k_1,k_2)\\in\\mathbb R^2$ 和 $m\\in\\mathbb R$，令 $d=2+m$。考虑磁通为 $\\pi/2$、带交错势的 Hofstadter 模型的布洛赫哈密顿量。\n\n$$\nH(\\mathbf k;m)=-\\begin{pmatrix}\nd & 1-i e^{2ik_1} & 1-i e^{2ik_2} & 0\\\\\n1+i e^{-2ik_1} & 0 & 0 & -i+e^{2ik_2}\\\\\n1+i e^{-2ik_2} & 0 & 0 & 1+i e^{2ik_1}\\\\\n0 & i+e^{-2ik_2} & 1-i e^{-2ik_1} & -d\n\\end{pmatrix}.\n$$\n\n将其特征值按从小到大排列为 $\\lambda_1(\\mathbf k;m)\\leq\\cdots\\leq\\lambda_4(\\mathbf k;m)$，按重数计入。令 $\\mathbf k_F=(\\pi/4,\\pi/4)$，并定义 $\\mu=\\lambda_3(\\mathbf k_F;0)$。证明 $\\lambda_4(\\mathbf k_F;0)=\\mu$，并证明对每个 $m\\in[-2,2]\\setminus\\{0\\}$，都存在 $\\delta>0$，使得对所有 $\\mathbf k\\in\\mathbb R^2$ 都有\n\n$$\n\\mu+\\delta\\leq\\lambda_4(\\mathbf k;m),\\qquad\n\\lambda_3(\\mathbf k;m)\\leq\\mu-\\delta\n.\n$$",
+          "title": "磁通为 π/2 的 Hofstadter 模型的统一费米能隙",
+          "value": "这个能隙给出了将论文的电导率定理应用于该四能带模型所需的非零质量谱分离条件。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Simone Fabbri",
+          "Giovanna Marcelli",
+          "Alessandro Giuliani"
+        ],
+        "locator": "§3.1, printed and PDF pp. 13–14. Eq. (3.3), the mass and Fermi energy definitions, and the paragraph beginning “In the MathematicaNotebook1.nb sheet we provide numerical evidence”.",
+        "path": "README.md",
+        "prior_credit": "Fabbri, Marcelli and Giuliani give numerical evidence in MathematicaNotebook1.nb and leave the analytic proof open in v1. TrureTuring proves the uniform separation and the equality at the specified zero-mass Fermi point in D5.S3.SpectralTopology.HalfFluxHofstadterMassGap.result at 1161e97e2525bf5f234321685d4420c8c52f30a4.",
+        "revision": "5abe597ddab16fb62ff20a1c30bab6cea2f9aaaf",
+        "sha256": "4527dfd230c38595c9e8d316c9ada4c2779968acfe1b06a7e292c4e13aeb5195"
+      },
+      "state": "preparing",
+      "target_digest": "887517b120d883c0406ac8cb040c0ba5652f98baea0ec4c42766c56353cf92ee"
+    }
+  }
 }
