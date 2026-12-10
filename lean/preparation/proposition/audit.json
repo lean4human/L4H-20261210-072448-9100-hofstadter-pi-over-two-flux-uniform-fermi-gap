@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The same expression is defined at m = 0 and m = ±2. Its exponentials are defined for every real momentum.",
+      "clause": "bloch-hamiltonian",
+      "conclusion": "The frozen function supplies the specific signed Hamiltonian whose eigenvalues enter both conjuncts of the target.",
+      "definitions": "The complex 4 by 4 matrix has all sixteen entries of Eq. (3.3), with an overall minus sign and d = 2 + m.",
+      "dependencies": "The frozen helper proves Hermiticity from the conjugate phases and real diagonal entries. The matrix definition uses Mathlib.",
+      "hypotheses": "The flux π/2, the square gauge and the staggered potential are fixed by the source matrix and the mass substitution.",
+      "nonvacuity": "For instance, k₁ = k₂ = 0 and m = 0 give a concrete matrix, and the family is defined throughout the gap domain.",
+      "quantifiers": "The Bloch definition takes arbitrary real k₁, k₂ and m, before the separate restriction on m in the gap assertion.",
+      "scope_and_credit": "The Bloch matrix, gauge and mass convention come from Fabbri, Marcelli and Giuliani, §3.1, Eq. (3.3) and the following text.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated eigenvalues stay in the enumeration, including the third and fourth values at the designated massless point.",
+      "clause": "ordered-bands",
+      "conclusion": "Indices 2 and 3 select the third and fourth eigenvalues in the increasing enumeration, respectively.",
+      "definitions": "The Hermitian eigenvalue enumeration eigenvalues₀ is decreasing. The map j.rev reverses it into the source order with multiplicity.",
+      "dependencies": "The definition uses Mathlib Hermitian spectral data and Fin.rev, together with the frozen Hermiticity lemma.",
+      "hypotheses": "The frozen file proves Hermiticity for the explicit matrix at every real input. The spectral definition admits repeated eigenvalues.",
+      "nonvacuity": "Fin 4 contains both selected indices and the Hermitian matrix at every input has four real eigenvalues counted with multiplicity.",
+      "quantifiers": "Each momentum and mass has four ordered real eigenvalues, indexed by j : Fin 4 in the Lean definition.",
+      "scope_and_credit": "The increasing order and multiplicity convention are given on p. 6. The selected neighboring bands are specified in §3.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero-mass assertion is the pointwise contact in §3.1. Global zero-mass extrema and uniqueness are independent subquestions.",
+      "clause": "zero-mass-reference",
+      "conclusion": "The equality states that the band with index 3, representing λ₄ at the fixed triple, is equal to the defined μ.",
+      "definitions": "hofstadterFermiEnergy is the value of hofstadterBand at that triple with zero-based index 2, representing λ₃.",
+      "dependencies": "This obligation uses Real.pi, the frozen band definition, and the Fermi energy obtained by evaluation of that band function.",
+      "hypotheses": "The reference mass is exactly zero for the contact equality. The closed-interval and nonzero hypotheses belong to the second conjunct.",
+      "nonvacuity": "The real triple and both band indices are explicitly given. The equality between the two band values is an obligation of the target.",
+      "quantifiers": "The first conjunct evaluates at the fixed real triple (π/4, π/4, 0). All mass and momentum coordinates in this conjunct are fixed.",
+      "scope_and_credit": "Page 13 gives the crossing and common Fermi energy. The fixed TrureTuring result proves the equality as its first conjunct.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both interval endpoints are included. The strict positivity requirement for the uniform gap only applies when the mass is nonzero.",
+      "clause": "nonzero-mass-gap",
+      "conclusion": "The fourth band is at least μ + δ and the third at most μ − δ, simultaneously and with the same δ at every momentum.",
+      "definitions": "μ is the massless reference at the Fermi point. The two inequalities use the third and fourth bands of the same family.",
+      "dependencies": "The two source extrema yield a common positive lower bound by taking their smaller distance to μ. The periodic band family transfers this bound to all real momenta.",
+      "hypotheses": "Lean uses −2 ≤ m, m ≤ 2 and m ≠ 0 as the antecedents. These three hypotheses exactly encode the source mass range.",
+      "nonvacuity": "The mass domain contains both endpoints and both signs, for example m = −1 and m = 1. Every admissible mass has a nonempty momentum domain.",
+      "quantifiers": "For each real m in the punctured closed interval, one positive δ is chosen before both universally quantified real momentum coordinates.",
+      "scope_and_credit": "The paper gives numerical evidence and states the expected analytic proof in §3.1. The registered TrureTuring declaration proves both inequalities.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The half-open representatives in Eq. (2.5) identify opposing edges. Continuity on the compact torus ensures that the extrema are attained.",
+      "clause": "momentum-periodicity",
+      "conclusion": "All real momenta represent the same band values as the Brillouin torus. Its fourth-band minimum exceeds μ and its third-band maximum is below μ whenever the target gap holds.",
+      "definitions": "The square-gauge lattice has generators 2e₁ and 2e₂, so its reciprocal lattice has period π in both coordinate directions.",
+      "dependencies": "The correspondence uses Eq. (2.5), the p. 6 continuity statement, the lattice generators on p. 12 and the phases of Eq. (3.3).",
+      "hypotheses": "Equation (3.3) is π-periodic in each coordinate. The ordered eigenvalues are continuous and reciprocally periodic as described on p. 6.",
+      "nonvacuity": "The Brillouin zone contains the origin and represents every real momentum modulo the reciprocal lattice. The universal statement has concrete instances at each mass.",
+      "quantifiers": "For each already chosen m and δ the two inequalities hold for all k₁ and k₂ in ℝ. Thus δ may depend on m.",
+      "scope_and_credit": "The torus convention is the paper’s. Lean encodes the uniform statement with real coordinates, and the periodicity argument establishes the correspondence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0e191ca6faace1a9661923b20dfc5bd286ae55033b7b61546b82e74892ab6d19",
+  "repository": "lean4human/L4H-20261210-072448-9100-hofstadter-pi-over-two-flux-uniform-fermi-gap",
+  "reviewer_operation": "site-review-uRvF95GefkCqYflPv4eFJ6pH8S-d6TjixR1e1HqHZzQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five anchored clauses cover the entire frozen mathematical statement and its assumptions, from Eq. (3.3), the real parameter domains, band order and defined reference μ to the contact at zero and the per-mass uniform inequalities. The reciprocal periods and continuous band functions identify all real momenta with the compact Brillouin torus for the source extrema. The remaining zero-mass global assertions of Assumption 2.1 and the neighboring hypotheses have their own source coordinates.",
+  "source_digest": "4527dfd230c38595c9e8d316c9ada4c2779968acfe1b06a7e292c4e13aeb5195",
+  "target_id": "proposition"
+}

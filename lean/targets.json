@@ -24,6 +24,30 @@
           "value": "这个能隙给出了将论文的电导率定理应用于该四能带模型所需的非零质量谱分离条件。"
         }
       },
+      "review": {
+        "boundary_cases": "The punctured closed mass interval retains its endpoints. The zero-mass contact is stated separately, and the Brillouin-zone edges are identified by reciprocal lattice translations.",
+        "correspondence": {
+          "conclusion": "The fourth band at the designated zero-mass point equals μ. For each admissible nonzero mass there is a common positive δ with λ₄ ≥ μ + δ and λ₃ ≤ μ − δ at every momentum.",
+          "correspondence": "The phases in Eq. (3.3) are π-periodic in both momenta. Continuity gives attained extrema on the compact Brillouin torus. The smaller of the two strict separations gives δ, and the uniform inequalities in turn bound the respective extrema strictly away from μ.",
+          "definitions": "The signed matrix uses d = 2 + m. The ordered bands repeat multiplicities. The Fermi energy is the third band at (π/4, π/4) and mass zero.",
+          "hypotheses": "The mass is real. The gap assertion includes −2 and 2 and excludes zero. Momentum ranges over the two-dimensional periodic model with the flux fixed at π/2.",
+          "reviewer": "site-review-uRvF95GefkCqYflPv4eFJ6pH8S-d6TjixR1e1HqHZzQ",
+          "scope": "This claim addresses the designated contact and the nonzero-mass part of Assumption 2.1 for the four-band model. The zero-mass global band edges, Fermi-point classification and other flux values are distinct questions.",
+          "source_statement": "Section 3.1, pp. 13–14, Eq. (3.3) and its following text give the four-band Hamiltonian, the zero-mass contact, and the two strict extrema inequalities with numerical evidence."
+        },
+        "dependencies": "The frozen target imports Mathlib and establishes its matrix’s Hermiticity from the phase identities. The pinned proof file uses the registered TrureTuring theorem at the same proposition.",
+        "domains": "The momenta and mass are real, the Bloch matrix acts on four complex coordinates, and the bands are indexed in increasing order with multiplicity.",
+        "evidence": {
+          "audit_sha256": "056b192c20eb3372afda8238cc4e73f81bdb4f2be30811ae0b877ea868a6dc53",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0e191ca6faace1a9661923b20dfc5bd286ae55033b7b61546b82e74892ab6d19"
+        },
+        "nonvacuity": "The punctured interval contains positive and negative masses, the two band indices are elements of Fin 4, and the Brillouin zone contains the origin.",
+        "preparer": "site-publication-5abe597ddab16fb62ff20a1c30bab6cea2f9aaaf",
+        "reviewer": "site-review-uRvF95GefkCqYflPv4eFJ6pH8S-d6TjixR1e1HqHZzQ",
+        "source_sha256": "4527dfd230c38595c9e8d316c9ada4c2779968acfe1b06a7e292c4e13aeb5195",
+        "target_digest": "887517b120d883c0406ac8cb040c0ba5652f98baea0ec4c42766c56353cf92ee"
+      },
       "source": {
         "authors": [
           "Simone Fabbri",
@@ -36,7 +60,7 @@
         "revision": "5abe597ddab16fb62ff20a1c30bab6cea2f9aaaf",
         "sha256": "4527dfd230c38595c9e8d316c9ada4c2779968acfe1b06a7e292c4e13aeb5195"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "887517b120d883c0406ac8cb040c0ba5652f98baea0ec4c42766c56353cf92ee"
     }
   }
